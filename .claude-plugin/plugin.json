@@ -1,0 +1,14 @@
+{
+  "name": "simplemuscle",
+  "displayName": "Simple Muscle",
+  "version": "0.1.0",
+  "description": "Design, review, and progress workout plans with exercise data and training history from Simple Muscle.",
+  "author": {
+    "name": "Creafexlab",
+    "url": "https://github.com/SimpleMuscle"
+  },
+  "homepage": "https://simplemuscle.ai",
+  "repository": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin",
+  "license": "MIT",
+  "keywords": ["fitness", "workouts", "strength-training", "hypertrophy", "training-plan", "progressive-overload"]
+}

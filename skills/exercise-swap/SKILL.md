@@ -1,0 +1,13 @@
+---
+description: Replaces an exercise with an approved pattern match. Use for swap exercise, substitute movement, equipment or preference alternative, or pain-free alternative.
+---
+
+Treat `$ARGUMENTS` as the workout, exercise, and reason already supplied.
+
+1. Identify the workout, the exercise to replace, and the reason: equipment, preference, or a requested pain-free alternative. Call `get_workout` if the current prescription is not already known.
+2. If pain, injury, or alarming symptoms are involved, stop the painful movement, do not diagnose or prescribe rehabilitation, and recommend a qualified professional. Continue only with a conservative substitution the user explicitly wants to consider.
+3. Call `list_exercises` or `search` for real candidate IDs that match the same movement pattern and intended stimulus. Call `show_exercise_info` for the strongest candidates so the user can inspect them.
+4. Propose one replacement and explain the movement-pattern match. Carry over the set and rep structure only when appropriate; set a conservative load expectation for the new exercise rather than copying the old kilogram value blindly.
+5. Show the exact before/after prescription and obtain explicit confirmation before any write.
+6. On confirmation, perform these writes in order: `remove_exercise_from_workout`, `add_exercise_to_workout`, then `update_exercise_sets`. Stop and report immediately if any step fails; do not continue blindly.
+7. Call `show_workout_overview` only after every approved write succeeds.
