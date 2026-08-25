@@ -1,6 +1,6 @@
 ---
 description: Creates an approved Simple Muscle plan with one plan write. Use for new plan, routine, split, hypertrophy plan, or strength block.
-argument-hint: [goal, days per week, equipment, constraints]
+argument-hint: "[goal] [days per week] [equipment] [constraints]"
 ---
 
 User brief: $ARGUMENTS

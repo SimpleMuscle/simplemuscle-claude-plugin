@@ -1,6 +1,6 @@
 ---
 description: Reviews recorded training without editing anything. Use for progress review, adherence, stalled lifts, volume drift, or planning the next block.
-argument-hint: [date window] [main lifts]
+argument-hint: "[date window] [main lifts]"
 ---
 
 User request: $ARGUMENTS

@@ -1,6 +1,6 @@
 ---
 description: Progresses an approved Simple Muscle workout. Use for increase weights, next week, double progression, update sets, or advance my program.
-argument-hint: [workout name] [date range]
+argument-hint: "[workout name] [date range]"
 ---
 
 User request: $ARGUMENTS
