@@ -1,8 +1,8 @@
 ---
-description: Applies training-programme principles. Use for plan, program, routine, split, progressive overload, hypertrophy, strength, volume, or deload.
+description: Applies training-program principles. Referenced by the other Simple Muscle skills. Use for plan, program, routine, split, progressive overload, hypertrophy, strength, volume, or deload.
 ---
 
-Apply these as judgment, not a rigid template. Fit the programme to the user's goal, schedule, equipment, experience, recovery, and confirmed restrictions.
+Apply these as judgment, not a rigid template. Fit the program to the user's goal, schedule, equipment, experience, recovery, and confirmed restrictions.
 
 1. **Choose the weekly structure from attendance reality.** For two or three days, prefer full-body or broad upper/lower exposure so a missed day does not erase a whole pattern. At four days, upper/lower or two complementary full-body pairs usually distribute work cleanly. Use more specialized splits only when the user has enough reliable days and needs the additional per-session focus.
 2. **Select by movement pattern, then check muscles.** Across the week, cover knee-dominant work, hip hinge, horizontal push and pull, vertical push and pull where appropriate, single-leg work, trunk function, and the user's goal-specific accessories. Do not force every pattern into every session, and do not treat a muscle checklist as a substitute for balanced movement exposure.
