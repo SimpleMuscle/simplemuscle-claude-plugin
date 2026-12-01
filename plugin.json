@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "simple-muscle",
+  "version": "0.2.0",
+  "description": "Design, review, and progress workout plans with exercise data and training history from Simple Muscle.",
+  "author": {
+    "name": "Creafexlab",
+    "email": "hello@simplemuscle.ai",
+    "url": "https://github.com/SimpleMuscle"
+  },
+  "homepage": "https://simplemuscle.ai/",
+  "keywords": [
+    "fitness",
+    "workouts",
+    "strength-training",
+    "hypertrophy",
+    "training-plan",
+    "progressive-overload"
+  ]
+}
