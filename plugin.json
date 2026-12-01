@@ -16,5 +16,6 @@
     "hypertrophy",
     "training-plan",
     "progressive-overload"
-  ]
+  ],
+  "license": "MIT"
 }
