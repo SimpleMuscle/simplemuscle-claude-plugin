@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "simple-muscle",
+  "displayName": "Simple Muscle",
+  "version": "1.0.0",
+  "description": "Save strength workout plans and review logged iPhone training with an authorized AI assistant.",
+  "logo": "assets/antigravity-logo.png",
+  "suggestedPrompts": [
+    "Review my last three completed workouts and propose a two-day dumbbell plan. Show the plan before saving."
+  ],
+  "author": {
+    "name": "Creafex Lab",
+    "url": "https://creafexlab.com/"
+  },
+  "homepage": "https://simplemuscle.ai/connect",
+  "repository": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "workout tracker",
+    "strength training",
+    "fitness",
+    "mcp"
+  ]
+}
