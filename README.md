@@ -71,3 +71,11 @@ MIT — see [LICENSE](LICENSE).
 ## Connect with Kiro
 
 [Add Simple Muscle to Kiro](https://kiro.dev/launch/mcp/add?name=simple-muscle&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.simplemuscle.ai%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D), then sign in to authorize access.
+
+## Gemini CLI
+
+```sh
+gemini extensions install https://github.com/SimpleMuscle/simplemuscle-claude-plugin
+```
+
+In Gemini CLI, run `/mcp auth simple-muscle` to sign in to your Simple Muscle account.
