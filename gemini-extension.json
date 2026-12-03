@@ -1,0 +1,10 @@
+{
+  "name": "simple-muscle",
+  "version": "1.0.0",
+  "description": "Save strength workout plans and review logged iPhone training with an authorized AI assistant.",
+  "mcpServers": {
+    "simple-muscle": {
+      "httpUrl": "https://api.simplemuscle.ai/mcp"
+    }
+  }
+}
