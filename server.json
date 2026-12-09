@@ -3,7 +3,7 @@
   "name": "io.github.SimpleMuscle/simple-muscle",
   "title": "Simple Muscle",
   "description": "Save strength workout plans and review logged iPhone training with an authorized AI assistant.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "websiteUrl": "https://simplemuscle.ai/",
   "repository": {
     "url": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://api.simplemuscle.ai/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://simplemuscle.ai/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }
